@@ -1,4 +1,4 @@
-#Taller de Proyecto II - Facultad de Informática - UNLP
+# Taller de Proyecto II - Facultad de Informática - UNLP
 
 ## Alumnos
 * Fico, Franco Daniel
