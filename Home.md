@@ -1,4 +1,5 @@
-# Práctica 1 - Taller de Proyecto II - Informática UNLP
+#Taller de Proyecto II - Facultad de Informática - UNLP
+
 ## Alumnos
 * Fico, Franco Daniel
 * Palazzesi, Nicolás
